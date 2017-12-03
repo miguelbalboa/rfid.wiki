@@ -1,4 +1,4 @@
-Welcome to the rfid wiki!
+Welcome to the MFRC522 rfid wiki!
 
 # Hardware
 ## RFID readers
@@ -8,6 +8,10 @@ An RFID reader's function is to interrogate RFID tags. The means of interrogatio
 ## Active tags
 ## Arduino
 # Software
+## NDEF extension
+A implementation of NDEF for MFRC522 can be found here:
+* https://github.com/Gargantuanman/MFR522_NDEF.git (seems not maintained)
+
 ## Access control
 ## Simple demos
 ## Asset tracking
