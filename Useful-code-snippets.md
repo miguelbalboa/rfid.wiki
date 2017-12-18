@@ -1,4 +1,4 @@
-Here you can find useful code snippets created by other users.
+Here you can find useful code snippets created by other users. If you add new code snippets please use the template which can be found [here](https://github.com/miguelbalboa/rfid/wiki/TEMPLATE-for-new-code-snippets).
 
 ## Detection of tag removal
 
