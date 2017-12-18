@@ -12,6 +12,7 @@ A implementation of NDEF for MFRC522 can be found here:
 # Examples / Projects
 
 ## Useful code snippets
+Can be found [here](https://github.com/miguelbalboa/rfid/wiki/Useful-code-snippets).
 
 # TODO's
 * Software
