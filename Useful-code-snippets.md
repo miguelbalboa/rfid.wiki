@@ -13,7 +13,7 @@ Used environment:
  * Arduino device: Arduino nano
  * MFRC522 device: RFID-RC522
 
-```arduino
+```c++
 #include <SPI.h>
 #include <MFRC522.h>
 
