@@ -1,0 +1,1 @@
+There are a few types of RC522 chips and boards.
