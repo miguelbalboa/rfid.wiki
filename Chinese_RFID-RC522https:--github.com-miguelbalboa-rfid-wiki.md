@@ -1,0 +1,22 @@
+AliExpress sells many very cheap (under 2$) boards named like "RFID module RC522 Kits S50 13.56 Mhz 6cm With Tags SPI Write & Read for arduno uno 2560"
+
+The board appears to have a clone chip labeled (in my case)
+```
+RC522
+12 02
+TXD6080
+NXP
+```
+
+The chip may also be identified by Version code obtained with reading VersionReg (37h register). The result is **12h**
+
+The chip appears to be crippled and not fully functional.
+
+Known flaws
+-----------
+
+
+See also
+--------
+1. [Review with photos (in Russian)](https://mysku.ru/blog/aliexpress/23114.html)
+2. [Some logs and stuff](https://github.com/ildar/libnfc/issues/1)
