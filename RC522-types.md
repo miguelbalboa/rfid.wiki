@@ -18,6 +18,10 @@ software version is: [92h](https://github.com/miguelbalboa/rfid/blob/master/src/
 ### Fudan Semiconductor FM17522 clone
 software version is: [88h](https://github.com/miguelbalboa/rfid/blob/master/src/MFRC522.cpp#L340)
 
+### Ultracheap Chinese board with label "RFID-RC522"
+software version is: **12h**
+This chip is crippled, doesn't execute all commands, [details](Chinese_RFID-RC522).
+
 See also
 --------
 1. [README](https://github.com/miguelbalboa/rfid#hardware)
