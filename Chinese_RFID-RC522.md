@@ -14,7 +14,10 @@ The chip appears to be crippled and not fully functional.
 
 Known flaws
 -----------
-
+1. VersionReg returns 12h, it's a clone, so ok
+2. Self-test returns zeroes
+3. Can't change UART speed (SerialSpeedReg)
+4. Can't change transmission data rate (TxModeReg) if tag present
 
 See also
 --------
