@@ -76,3 +76,87 @@ void loop() {
 }
 ```
 
+
+## Example code to save the card data to an array (MIFARE Ultralight) 
+
+Source: https://github.com/miguelbalboa/rfid/issues/384
+
+Credits: https://github.com/CptAwe
+
+Used environment:
+ * OS version: Win XX
+ * Arduino IDE version: 1.x.x
+ * MFRC522 Library version: 1.x.x
+ * Arduino device: Arduino nano
+ * MFRC522 device: RFID-RC522
+
+```c++
+byte Card[16][4];
+
+// fills the "Card[16][4]" with 0s
+void ResetInfo(){
+	for (int i=0; i<=15; i++){
+		for (int j=0; j<=4; j++){
+			Card[i][j]=0;
+		}
+	}
+}
+
+// fills the "Card[16][4]" with data
+void ReadInfo() {
+
+	ResetInfo();
+  
+  MFRC522::StatusCode status;
+
+  byte buffer[18]; // 16 (data) + 2 (CRC)
+
+  for (byte page=0; page<=15; page+=4){
+
+    byte byteCount = sizeof(buffer);
+    status=NFC.MIFARE_Read(page,buffer,&byteCount);
+    if (status != NFC.STATUS_OK) {
+      Serial.print(F("MIFARE_Read() failed: "));
+      Serial.println(NFC.GetStatusCodeName(status));
+      return;
+    }
+
+    //      [page][index]
+    //       0-15   0-3
+    //  Card [16]   [4]
+    //
+    //      0-3   page 0
+    //      4-7   page 1
+    //      8-11  page 2
+    //     12-15  page 3
+    //  buffer[16+2]
+
+    int i_=0;
+    for (int i=page; i<=page+3; i++){
+      for (int j=0; j<=3; j++){
+        Card[i][j]=buffer[4*i_ + j];
+      }
+      i_++;
+    }
+  }
+  
+  //  This is to stop the card from sending the info over and over again
+  NFC.PICC_HaltA();
+}
+
+// shows the "Card[16][4]" after filling it
+void ShowInfo(){
+
+  ReadInfo();
+
+  Serial.println("--------------------------");
+  for (int i=0; i<16; i++){
+    for (int j=0; j<4; j++){
+      Serial.print(Card[i][j],HEX);
+      Serial.print(" ");
+    }
+    Serial.println();
+  }
+  Serial.println("--------------------------");
+}
+```
