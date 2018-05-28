@@ -84,10 +84,10 @@ Source: https://github.com/miguelbalboa/rfid/issues/384
 Credits: https://github.com/CptAwe
 
 Used environment:
- * OS version: Win XX
- * Arduino IDE version: 1.x.x
- * MFRC522 Library version: 1.x.x
- * Arduino device: Arduino nano
+ * OS version: Win 10
+ * Arduino IDE version: 1.8.5
+ * MFRC522 Library version: 1.4.0
+ * Arduino device: Arduino UNO
  * MFRC522 device: RFID-RC522
 
 ```c++
