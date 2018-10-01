@@ -3,7 +3,7 @@
 Author: 
 Source: https://github.com/miguelbalboa/rfid/pull/420
 
-This code is basically the same as AccessControl, except adds a 16x2 LCD to the mix. Much of the Serial output has been commented out because I use a program - CoolTerm, to read the Arduino Serial output.
+This code is much the same as AccessControl, except adds a 16x2 LCD to the mix. Much of the Serial output has been commented out because I use a program - CoolTerm, to read the Arduino Serial output.
 It then stores this information to a .txt file, where, if there are any issues, I can go back, and see cards read, and if they were known or not. I changed the LED portion of code to where the blue light acts as a power light, the Red LED acts as information - the door is locked, and Green LED - the door is unlocked. The LCD reads out basic information - Welcome, or Access Denied. It also tells you if the MFRC522 is disconnected.
 One problem I had adding the 16x2 LCD, is that it would lock up after each card scan, making it unusable until the Arduino was reset. I added a reset that reset code after each scan, but not noticeable to the user. The door locks after the reset, ensuring the user gets in, and door locks after they go in. An Arduino Mega was required, as the LCD needed lots of pins.
 
