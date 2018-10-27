@@ -1,6 +1,6 @@
-AliExpress sells many very cheap (under 2$) boards named like "RFID module RC522 Kits S50 13.56 Mhz 6cm With Tags SPI Write & Read for arduno uno 2560"
+AliExpress (also eBay, Amazon) sells many very cheap (under 2$) boards named like "RFID module RC522 Kits S50 13.56 Mhz 6cm With Tags SPI Write & Read for arduno uno 2560".
 
-The board appears to have a clone chip labeled (in my case)
+Some of the boards appears to have a clone chip labeled (in my case)
 ```
 RC522
 12 02
