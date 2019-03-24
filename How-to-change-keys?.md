@@ -1,6 +1,7 @@
-Mifare Classics use 2 keys to manage the access to the content of a block. They can be changed to a custom key.
+## Basics
+Mifare Classics use 2 different keys to manage the access to the content of a block. They can be changed to a custom key.
 
-Example created by @iZhangHui (2 Feb 2019):
+## Example created by @iZhangHui (2 Feb 2019)
 ```c++
 /**
    ----------------------------------------------------------------------------
