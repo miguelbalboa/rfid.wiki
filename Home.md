@@ -8,6 +8,7 @@ An RFID reader's function is to interrogate RFID tags. The means of interrogatio
 ## NDEF extension
 A implementation of NDEF for MFRC522 can be found here:
 * https://github.com/Gargantuanman/MFR522_NDEF (seems not maintained)
+* https://github.com/BoolLi/RC522_RFID_NFC_Utilities (seems not maintained)
 
 ## DESFire extension
 * https://github.com/JPG-Consulting/rfid-desfire (seems not maintained)
