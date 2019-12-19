@@ -18,6 +18,7 @@ Known flaws
 2. Self-test returns zeroes
 3. Can't change UART speed (SerialSpeedReg)
 4. Can't change transmission data rate (TxModeReg) if tag present
+5. The SoftReset command does not reset the device, registers affected only. Hardware reset is working correctly.
 
 See also
 --------
