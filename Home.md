@@ -9,6 +9,9 @@ An RFID reader's function is to interrogate RFID tags. The means of interrogatio
 Explicit ESP32 support:
 * https://github.com/MasZakky/rfid
 
+## Simplified read and write data to tag
+* https://github.com/pablo-sampaio/easy_mfrc522
+
 ## NDEF extension
 A implementation of NDEF for MFRC522 can be found here:
 * https://github.com/Gargantuanman/MFR522_NDEF (seems not maintained)
